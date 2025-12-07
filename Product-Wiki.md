@@ -1,5 +1,4 @@
-# Product Requirements Document (PRD) v0.1.2
-## CrisisMesh - Offline Emergency Communication Network
+# CrisisMesh - Offline Emergency Communication Network
 
 **Document Version:** 0.1.2  
 **Last Updated:** December 7, 2025  
